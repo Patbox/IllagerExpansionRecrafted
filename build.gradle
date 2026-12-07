@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17.+'
+    id 'net.fabricmc.fabric-loom' version '1.19.+'
     id 'maven-publish'
     id "com.modrinth.minotaur" version "2.+"
 }
@@ -50,12 +50,12 @@ dependencies {
 
     compileOnly /*modRuntimeOnly*/("eu.pb4:trinkets:4.2.0+26.3")
 
-    implementation include("eu.pb4:sgui:2.2.0+26.3")
-    implementation "eu.pb4:polymer-autohost:0.18.0+26.3-rc-1"
-    implementation "eu.pb4:polymer-core:0.18.0+26.3-rc-1"
-    implementation "eu.pb4:polymer-resource-pack:0.18.0+26.3-rc-1"
-    implementation "eu.pb4:polymer-resource-pack-extras:0.18.0+26.3-rc-1"
-    implementation "eu.pb4:polymer-virtual-entity:0.18.0+26.3-rc-1"
+    implementation include("eu.pb4:sgui:2.3.0+26.4")
+    implementation "eu.pb4:polymer-autohost:0.19.0+26.4-rc-1"
+    implementation "eu.pb4:polymer-core:0.19.0+26.4-rc-1"
+    implementation "eu.pb4:polymer-resource-pack:0.19.0+26.4-rc-1"
+    implementation "eu.pb4:polymer-resource-pack-extras:0.19.0+26.4-rc-1"
+    implementation "eu.pb4:polymer-virtual-entity:0.19.0+26.4-rc-1"
     implementation include("xyz.nucleoid:server-translations-api:3.2.0+26.3")
 }
 
@@ -69,10 +69,6 @@ processResources {
     from("src/main/resources/data/illagerexp/lang") {
         into("assets/illagerexp/lang")
     }
-}
-
-tasks.withType(JavaCompile).configureEach {
-    it.options.release = 25
 }
 
 java {

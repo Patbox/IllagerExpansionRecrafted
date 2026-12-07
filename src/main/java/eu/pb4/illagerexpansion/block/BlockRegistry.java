@@ -16,7 +16,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -26,7 +26,7 @@ public class BlockRegistry {
 
     //Decoration Blocks
     public static final Block IMBUING_TABLE = registerBlock("imbuing_table",
-            (s) -> new ImbuingTableBlock(s.mapColor(MapColor.COLOR_ORANGE).sound(SoundType.COPPER).strength(4f).requiresCorrectToolForDrops()), true);
+            (s) -> new ImbuingTableBlock(s.mapColor(MapColor.COLOR_ORANGE).sound(BlockSoundSets.COPPER).strength(4f).requiresCorrectToolForDrops()), true);
 
 
     public static final Block MAGIC_FIRE = registerBlock("magic_fire",

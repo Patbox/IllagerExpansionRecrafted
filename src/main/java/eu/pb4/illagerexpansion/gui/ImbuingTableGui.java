@@ -43,23 +43,23 @@ public class ImbuingTableGui extends SimpleGui {
                 : Component.literal("Imbue")
         );
 
-        this.setSlot(18 + 1, new Slot(this.input, 0, 26, 54) {
+        this.setSlot(18 + 1, new Slot(this.input, 0, 26, 54, Slot.Section.CONTAINER) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return stack.is(Items.ENCHANTED_BOOK);
             }
         });
 
-        this.setSlot(18 + 4, new Slot(this.input, 1, 80, 54));
+        this.setSlot(18 + 4, new Slot(this.input, 1, 80, 54, Slot.Section.CONTAINER));
 
-        this.setSlot(18 + 7, new Slot(this.input, 2, 134, 54) {
+        this.setSlot(18 + 7, new Slot(this.input, 2, 134, 54, Slot.Section.CONTAINER) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return stack.is(ItemRegistry.HALLOWED_GEM);
             }
         });
 
-        this.setSlot(4, new Slot(this.output, 3, 80, 14) {
+        this.setSlot(4, new Slot(this.output, 3, 80, 14, Slot.Section.CONTAINER) {
             @Override
             public boolean mayPlace(ItemStack stack) {
                 return false;

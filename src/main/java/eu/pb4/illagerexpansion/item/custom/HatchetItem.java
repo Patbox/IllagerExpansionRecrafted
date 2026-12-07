@@ -36,6 +36,7 @@ import org.jetbrains.annotations.Nullable;
 import net.fabricmc.fabric.api.networking.v1.context.PacketContext;
 
 import java.util.List;
+import java.util.Optional;
 
 public class HatchetItem extends Item implements PolymerAutoItem {
     public HatchetItem(Item.Properties settings) {
@@ -116,7 +117,7 @@ public class HatchetItem extends Item implements PolymerAutoItem {
         var out = PolymerAutoItem.super.getPolymerItemStack(itemStack, tooltipType, context, lookup);
         if (!out.has(DataComponents.CONSUMABLE)) {
             out.set(DataComponents.CONSUMABLE, new Consumable(
-                    99999999999999999f, getUseAnimation(itemStack), BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), false, List.of()
+                    99999999999999999f, getUseAnimation(itemStack), Optional.empty(), false, List.of()
                     ));
         }
         return out;

@@ -20,7 +20,7 @@ public class SoundRegistry {
     public static SoundEvent ARCHIVIST_DEATH = registerSoundEvent("archivist_death", SoundEvents.ILLUSIONER_DEATH);
     public static SoundEvent SORCERER_CAST = registerSoundEvent("sorcerer_cast", SoundEvents.EVOKER_CAST_SPELL);
     public static SoundEvent SORCERER_COMPLETE_CAST = registerSoundEvent("sorcerer_complete_cast", SoundEvents.ILLUSIONER_MIRROR_MOVE);
-    public static SoundEvent HORN_OF_SIGHT = registerSoundEvent("horn_of_sight", SoundEvents.EMPTY);
+    public static SoundEvent HORN_OF_SIGHT = registerSoundEvent("horn_of_sight");
     public static SoundEvent INVOKER_FANGS = registerSoundEvent("invoker_fangs", SoundEvents.EVOKER_FANGS_ATTACK);
     public static SoundEvent INVOKER_HURT = registerSoundEvent("invoker_hurt", SoundEvents.EVOKER_HURT);
     public static SoundEvent INVOKER_DEATH = registerSoundEvent("invoker_death", SoundEvents.EVOKER_DEATH);
@@ -55,6 +55,14 @@ public class SoundRegistry {
         Identifier id = Identifier.fromNamespaceAndPath(IllagerExpansion.MOD_ID, name);
         var event = Registry.register(BuiltInRegistries.SOUND_EVENT, id, new SoundEvent(id, Optional.empty()));
         PolymerSoundEvent.registerOverlay(event, soundEvent);
+        RegistrySyncUtils.setServerEntry(BuiltInRegistries.SOUND_EVENT, event);
+        return event;
+    }
+
+    private static SoundEvent registerSoundEvent(String name) {
+        Identifier id = Identifier.fromNamespaceAndPath(IllagerExpansion.MOD_ID, name);
+        var event = Registry.register(BuiltInRegistries.SOUND_EVENT, id, new SoundEvent(id, Optional.empty()));
+        PolymerSoundEvent.registerOverlay(event);
         RegistrySyncUtils.setServerEntry(BuiltInRegistries.SOUND_EVENT, event);
         return event;
     }

@@ -109,7 +109,7 @@ public class PotionBowAttackGoal<T extends Monster> extends Goal {
                     return;
                 }
                 final float f = (float) Math.sqrt(d) / this.maxShootRange;
-                final float g = Mth.clamp(f, 0.1f, 1.0f);
+                final float g = Math.clamp(f, 0.1f, 1.0f);
                 this.owner.performRangedAttack(livingEntity, g);
                 this.updateCountdownTicks = Mth.floor(f * (this.maxIntervalTicks - this.minIntervalTicks) + this.minIntervalTicks);
             } else if (this.updateCountdownTicks < 0) {

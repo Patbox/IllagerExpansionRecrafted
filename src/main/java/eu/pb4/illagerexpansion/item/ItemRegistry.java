@@ -79,23 +79,23 @@ public class ItemRegistry {
 
     //SPAWN EGGS
     public static final Item PROVOKER_SPAWN_EGG = registerItem("provoker_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.PROVOKER)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.PROVOKER)));
     public static final Item SURRENDERED_SPAWN_EGG = registerItem("surrendered_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.SURRENDERED)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.SURRENDERED)));
     public static final Item BASHER_SPAWN_EGG = registerItem("basher_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.BASHER)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.BASHER)));
     public static final Item SORCERER_SPAWN_EGG = registerItem("sorcerer_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.SORCERER)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.SORCERER)));
     public static final Item ARCHIVIST_SPAWN_EGG = registerItem("archivist_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.ARCHIVIST)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.ARCHIVIST)));
     public static final Item ILLAGER_BRUTE_SPAWN_EGG = registerItem("inquisitor_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.INQUISITOR)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.INQUISITOR)));
     public static final Item MARAUDER_SPAWN_EGG = registerItem("marauder_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.MARAUDER)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.MARAUDER)));
     public static final Item ALCHEMIST_SPAWN_EGG = registerItem("alchemist_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.ALCHEMIST)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.ALCHEMIST)));
     public static final Item FIRECALLER_SPAWN_EGG = registerItem("firecaller_spawn_egg",
-            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawnEgg(EntityRegistry.FIRECALLER)));
+            (s) -> new PolymerSpawnEggItem(Items.VINDICATOR_SPAWN_EGG, s.spawns(EntityRegistry.FIRECALLER)));
     public static final TagKey<Item> MAGIC_DAMAGE_BLOCKING_ARMOR = TagKey.create(Registries.ITEM, id("magic_damage_blocking_armor"));
 
     public static Item registerItem(String name, Function<Item.Properties, Item> function) {
